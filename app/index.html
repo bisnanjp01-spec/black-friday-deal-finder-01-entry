@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FridayFinder 2026 — Real Black Friday &amp; Cyber Monday Deals, Checked Today</title>
+<meta name="description" content="67 real Black Friday and Cyber Monday deals, each price-checked 27 Nov 2026 at the named store, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">BLACK FRIDAY 2026 &middot; CYBER MONDAY 30 NOV</p>
+    <h1>FridayFinder <span>2026</span></h1>
+    <p class="tagline">Real deals, checked today — not inflated “was” prices. Every deal below was found and price-checked by our agent on <strong>27 Nov 2026</strong> at the named store, with the source that showed the price.</p>
+    <div class="stats" id="stats" aria-label="Deal statistics"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Find a deal">
+    <div class="search-row">
+      <label class="search-box">
+        <span class="visually-hidden">Search deals</span>
+        <input id="search" type="search" placeholder="Search a product, brand or store — try “AirPods”, “OLED” or “Dyson”…" autocomplete="off">
+      </label>
+      <label class="ctl">Sort
+        <select id="sort">
+          <option value="discount">Biggest % off first</option>
+          <option value="saved">Biggest $ saving first</option>
+          <option value="price-asc">Lowest price first</option>
+          <option value="price-desc">Highest price first</option>
+          <option value="newlow">New lows first</option>
+        </select>
+      </label>
+      <label class="ctl">Min discount
+        <select id="min-discount">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label class="ctl">Store
+        <select id="store"></select>
+      </label>
+      <label class="ctl">Verdict
+        <select id="verdict">
+          <option value="all">Any verdict</option>
+          <option value="new-low">New low only</option>
+          <option value="strong">Strong deals only</option>
+          <option value="good">Good prices only</option>
+          <option value="routine">Routine sales only</option>
+        </select>
+      </label>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+    <p class="count" id="count" aria-live="polite"></p>
+  </section>
+
+  <section class="compare" aria-label="Same product at more than one store">
+    <h2>Same product, more than one store</h2>
+    <p class="section-note">We compared the headline deals across stores before listing them — the best price wins, and a tie is a tie.</p>
+    <table class="compare-table">
+      <thead><tr><th>Product</th><th>Store prices (27 Nov 2026)</th><th>Best price</th></tr></thead>
+      <tbody id="compare-body"></tbody>
+    </table>
+  </section>
+
+  <section aria-label="Deals">
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>No deals match that search. Try a shorter word, or clear a filter.</p>
+  </section>
+
+  <section class="method" aria-label="How the prices were checked">
+    <h2>How every price was checked</h2>
+    <ul>
+      <li><strong>Found, not invented.</strong> Each deal was read on 27 Nov 2026 at the named store or in a deals roundup that names the store (MacRumors, CNN Underscored, DealNews, Slickdeals, 9to5Toys, Redmond Pie, PopSci and others). No product, store, price or link here comes from anywhere else.</li>
+      <li><strong>Discounts are computed.</strong> The % off on every card is calculated from the sale price and the usual price shown — the two numbers always add up.</li>
+      <li><strong>The verdict is honest.</strong> <span class="pill new-low">NEW LOW</span> means the lowest price ever tracked for that product. <span class="pill strong">STRONG DEAL</span> means 40%+ off or a standout dollar saving. <span class="pill good">GOOD PRICE</span> is a solid Black Friday cut. <span class="pill routine">ROUTINE SALE</span> is a small cut — fine, but not the sale’s best.</li>
+      <li><strong>Prices move fast.</strong> Black Friday prices change by the hour and stock runs out. The store page is the final word — if the price there differs, trust the store.</li>
+    </ul>
+    <p class="checked-line" id="checked-line"></p>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>FridayFinder 2026 — an independent deal finder. Not affiliated with Amazon, Best Buy, Walmart, Target, Dell or any brand shown. Store links open the product at the named store. Prices in USD, checked 27 Nov 2026.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
